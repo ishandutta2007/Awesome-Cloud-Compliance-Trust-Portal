@@ -116,7 +116,7 @@ This repository tracks the modern cloud compliance and trust portal landscape ac
 
 
 
-> The global Governance, Risk, and Compliance (GRC) and cloud security posture software market exceeds **$18 billion+** in 2026 and is projected to surpass **$42 billion by 2033** (**13%+ CAGR**), accelerated by continuous compliance automation, supply-chain vendor risk reviews, and AI governance frameworks (ISO 42001, NIST AI RMF). Commercial leaders (**OneTrust**, **Vanta**, **Drata**, **SafeBase**, **Secureframe**, **Hyperproof**) dominate automated evidence collection and enterprise Trust Portals, while open-source platforms (**CISO Assistant**, **Eramba**, **Prowler**, **Steampipe**, **Open Policy Agent**, **Comply**) empower security teams to self-host transparent compliance programs.
+> The global Governance, Risk, and Compliance (GRC) and cloud security posture software market exceeds **$18 billion+** in 2026 and is projected to surpass **$42 billion by 2033** (**13%+ CAGR**), accelerated by continuous compliance automation, supply-chain vendor risk reviews, and AI governance frameworks (ISO 42001, NIST AI RMF). The sector is **moderately concentrated** at the top—with commercial leaders (**OneTrust**, **Vanta**, **Drata**, **SafeBase**, **Secureframe**, **Hyperproof**) capturing the majority of enterprise and mid-market spend—while remaining **fragmented** across specialized vertical, regional, and open-source niches (**CISO Assistant**, **Eramba**, **Prowler**, **Steampipe**, **Open Policy Agent**, **Comply**).
 
 
 
