@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="190" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="240" r="210" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;930;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;200;240" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Line (background) -->
+  <path d="M 60 300 Q 320 260 600 295 T 1140 285" fill="none" stroke="url(#accentLine)" stroke-width="2" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Text Panel (ensures title & subtitle stay readable in foreground) -->
+  <rect x="90" y="62" width="1020" height="175" rx="14" fill="#0b1120" fill-opacity="0.72" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+    Awesome Cloud Compliance &amp; Trust Portal
+  </text>
+  <text x="600" y="168" text-anchor="middle" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">
+    Curated Directory of Trust Centers, Compliance Automation, CSPM, GRC &amp; Policy-as-Code
+  </text>
+
+  <!-- Feature Pills (below foreground text, never overlapping) -->
+  <g transform="translate(215, 195)">
+    <rect x="0" y="0" width="145" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+    <text x="72" y="19" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#e0f2fe">SOC 2 &amp; ISO 27001</text>
+
+    <rect x="160" y="0" width="145" height="28" rx="14" fill="#0f172a" stroke="#818cf8" stroke-width="1"/>
+    <text x="232" y="19" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#e0e7ff">Trust Centers</text>
+
+    <rect x="320" y="0" width="145" height="28" rx="14" fill="#0f172a" stroke="#34d399" stroke-width="1"/>
+    <text x="392" y="19" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#d1fae5">CSPM &amp; GRC</text>
+
+    <rect x="480" y="0" width="145" height="28" rx="14" fill="#0f172a" stroke="#f472b6" stroke-width="1"/>
+    <text x="552" y="19" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#fce7f3">Policy-as-Code</text>
+
+    <rect x="640" y="0" width="130" height="28" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-width="1"/>
+    <text x="705" y="19" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#fef3c7">AI Questionnaires</text>
+  </g>
+</svg>

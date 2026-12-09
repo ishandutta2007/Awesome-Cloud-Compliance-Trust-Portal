@@ -1,3 +1,9 @@
+<div align="center">
+
+![Awesome Cloud Compliance & Trust Portal Banner](assets/banner.svg)
+
+</div>
+
 # Awesome-Cloud-Compliance-Trust-Portal
 
 ## Top Cloud Compliance & Trust Portal Tools Ecosystem
@@ -151,3 +157,24 @@ Below is a detailed comparison of commercial Cloud Compliance Automation platfor
 | **[Hyperproof](https://hyperproof.io)** | **~$200M+ Est. Valuation** ($68M+ raised) | 📋 Enterprise compliance operations and risk management platform built for complex multi-framework control mapping and audit collaboration. | Cross-framework control crosswalks (75+ frameworks), Hypersync automated evidence, risk register | **Quote-based** (Starts ~$12,000–$20,000+/yr based on user seats and active frameworks) | **No permanent free tier**; custom enterprise evaluation and live workflow demo |
 
 | **[Anecdotes](https://anecdotes.ai)** | **~$150M+ Est. Valuation** ($55M+ raised, Series B) | 📊 Data-driven enterprise GRC platform utilizing automated data pipelines and AI agents to power continuous compliance and risk posture. | Data-first evidence normalization, multi-framework GRC, AI compliance assistant, audit portal | **Quote-based** (Enterprise annual contracts starting ~$25,000–$50,000+/yr) | **No permanent free tier**; tailored enterprise GRC architecture demo upon inquiry |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+Self-hosted GRC platforms, multi-cloud security posture management (CSPM) scanners, and Policy-as-Code engines—**sorted by GitHub stars (descending)**:
+
+| Repository | Category | Key Capabilities & Compliance Frameworks |
+|:---|:---|:---|
+| 🛡️ **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers) | **CSPM & Cloud Auditing** | Multi-cloud security assessments (AWS, Azure, GCP, Kubernetes) covering **CIS, SOC 2, ISO 27001, HIPAA, GDPR, NIST, PCI-DSS**. |
+| ⚖️ **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers) | **Policy-as-Code** | CNCF graduated general-purpose policy engine (Rego) for Kubernetes admission control, API authorization, and CI/CD compliance gates. |
+| 🔍 **[Checkov](https://github.com/bridgecrewio/checkov)** [![GitHub stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers) | **IaC Security & Compliance** | Static code analysis for Terraform, CloudFormation, Kubernetes, and Helm charts to catch misconfigurations before deployment. |
+| 🔌 **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers) | **Cloud Asset & Compliance SQL** | Query cloud APIs (AWS, Azure, GCP, GitHub, Okta) using SQL and run **SOC 2, HIPAA, CIS, NIST** compliance benchmarks. |
+| ☸️ **[Kyverno](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers) | **Kubernetes Policy-as-Code** | Kubernetes-native policy engine to validate, mutate, and generate configurations without learning a new language. |
+| 🧹 **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers) | **Cloud Governance & Remediation** | YAML-based rules engine for real-time cloud security, cost optimization, and automated compliance remediation across AWS, Azure, and GCP. |
+| 🔭 **[ScoutSuite](https://github.com/nccgroup/ScoutSuite)** [![GitHub stars](https://img.shields.io/github/stars/nccgroup/ScoutSuite?style=social&color=white)](https://github.com/nccgroup/ScoutSuite/stargazers) | **Multi-Cloud Security Auditing** | Agentless multi-cloud security posture auditing tool that gathers configuration data via cloud provider APIs and generates HTML reports. |
+| 🏛️ **[CISO Assistant](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers) | **Open-Source GRC** | Modern, self-hosted GRC & risk management platform supporting **ISO 27001, SOC 2, NIST CSF, NIS2, DORA, and EU AI Act**. |
+| 📋 **[Eramba](https://github.com/eramba/eramba)** [![GitHub stars](https://img.shields.io/github/stars/eramba/eramba?style=social&color=white)](https://github.com/eramba/eramba/stargazers) | **Enterprise GRC** | Open-source GRC platform for risk management, compliance mapping, internal audits, policy management, and incident tracking. |
+| 📝 **[Comply](https://github.com/strongdm/comply)** [![GitHub stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers) | **Policy & SOC 2 Automation** | Markdown-driven compliance automation tool for generating **SOC 2** policies, procedures, and audit-ready documentation. |
